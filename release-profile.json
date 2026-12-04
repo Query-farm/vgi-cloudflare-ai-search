@@ -1,0 +1,8 @@
+{
+  "service": "ai_search",
+  "candidate_repository": "Query-farm/vgi-cloudflare-ai-search",
+  "bin": "vgi-cloudflare-ai-search-worker",
+  "entry": "src/entries/ai_search.ts",
+  "version": "0.1.0",
+  "published": false
+}
